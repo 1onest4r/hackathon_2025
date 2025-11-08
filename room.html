@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Өрөө - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд</span>
+    </div>
+    <nav style="display:flex; gap:10px;">
+      <a class="btn secondary" href="teacher-dashboard.html">Самбар</a>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-top:24px;">
+    <section class="card panel">
+      <h2 style="margin-top:0;">Өрөөний тойм</h2>
+      <div id="room-info"></div>
+    </section>
+
+    <section class="card panel" style="margin-top:24px;">
+      <header style="display:flex; justify-content:space-between; align-items:center; gap:16px;">
+        <div>
+          <h3 style="margin:0;">Хүлээж буй тоглогчид</h3>
+          <p class="muted" style="margin:6px 0 0;">Өрөөнд нэгдсэн сурагчид одоогийн оноотойгоо энд харагдана.</p>
+        </div>
+        <a id="start-game-btn" class="btn" href="#">Тоглоом эхлүүлэх</a>
+      </header>
+      <div class="spacer"></div>
+      <div id="room-players"></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

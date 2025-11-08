@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тоглоомын сэдвүүд - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд</span>
+    </div>
+    <nav style="display:flex; gap:10px;">
+      <a class="btn secondary" href="teacher-dashboard.html">Багшийн самбар</a>
+      <a class="btn secondary" href="student-dashboard.html">Сурагчийн самбар</a>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-top:24px;">
+    <section class="card topics-layout">
+      <aside class="topics-sidebar">
+        <h2 style="margin:0 0 12px;">Тоглоомын сэдвүүд</h2>
+        <p class="muted" style="margin:0 0 18px;">Сэдвийг сонгоод жишээ анхаарах талбаруудыг хараарай.</p>
+        <nav class="topics-nav">
+          <button class="topic-link active" data-topic="math">10-р Анги</button>
+          <button class="topic-link" data-topic="science"> 11-р Анги</button>
+          <button class="topic-link" data-topic="history">12-р Анги</button>
+          <button class="topic-link" data-topic="languages">Тэст</button>
+          <button class="topic-link" data-topic="geography">Тэст</button>
+          <button class="topic-link" data-topic="technology">Тэст</button>
+        </nav>
+      </aside>
+
+      <section class="topics-hero" id="topic-hero">
+        <div class="card panel">
+          <strong>Сэдвийг сонгоно уу</strong>
+          <p class="muted" style="margin-top:12px;">Зүүн талаас ямар ч сэдвийг сонгоод анхаарах талбарууд, асуултын санаанууд, болон жишээ асуултыг урьдчилан хараарай.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

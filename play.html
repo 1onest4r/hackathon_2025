@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Шууд тоглоом - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд Шууд</span>
+    </div>
+    <nav style="display:flex; gap:10px; align-items:center;">
+      <a class="btn secondary" href="room.html">Өрөөний заал</a>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-top:24px;">
+    <section class="card panel host-room-summary">
+      <div class="host-room-meta" id="host-room-meta"></div>
+      <div class="host-room-actions">
+        <button class="btn" id="host-reset-game" type="button">Оноо дахин тохируулах</button>
+        <button class="btn secondary" id="host-clear-answers" type="button">Хариултууд цэвэрлэх</button>
+      </div>
+    </section>
+
+    <section class="host-grid">
+      <div class="host-column card panel" id="host-question">
+        <div id="question-stage" class="question-stage waiting">
+          <p class="muted">Эхлэхийн тулд асуулт сонгоно уу. Одоогийн асуулт болон цаг энд харагдана.</p>
+        </div>
+        <div class="host-controls">
+          <div class="control-group">
+            <strong>Сонгодог удирдлага</strong>
+            <div class="control-row">
+              <button class="btn" id="begin-classic" type="button">Дараагийн асуулт</button>
+              <button class="btn secondary" id="reveal-classic" type="button" disabled>Хариулт харуулах</button>
+              <button class="btn secondary" id="close-classic" type="button" disabled>Асуулт хаах</button>
+            </div>
+          </div>
+          <div class="control-group" id="jeopardy-controls" style="display:none;">
+            <strong>Жеопарди самбар</strong>
+            <div id="jeopardy-board" class="jeopardy-board"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="host-column card panel" id="host-scoreboard">
+        <h3 style="margin-top:0;">Онооны самбар</h3>
+        <p class="muted" id="scoreboard-status">Тоглогчдыг хүлээж байна…</p>
+        <div id="scoreboard-table"></div>
+        <div class="spacer"></div>
+        <div id="recent-question-log" class="question-log"></div>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/questions.js"></script>
+  <script src="assets/game.js"></script>
+</body>
+</html>
+
+

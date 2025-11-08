@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сурагчийн нэвтрэх - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд</span>
+    </div>
+    <a class="btn secondary" href="index.html">Буцах</a>
+  </header>
+
+  <main class="container" style="padding-top:32px;">
+    <div class="auth-layout">
+      <section class="auth-hero card">
+        <h1>Сайн байна уу!</h1>
+        <p class="muted">Тоглоомд нэвтрэх болон өрөөнд нэгдэхийн тулд нэвтрэнэ үү.</p>
+      </section>
+      <section class="auth-form card">
+        <form action="student-dashboard.html" method="get">
+          <label class="label" for="s-id">Нэвтрэх дугаар</label>
+          <input class="input" id="s-id" name="id" type="text" placeholder="жишээ: S-55231" required>
+
+          <label class="label" for="s-pass">Нууц үг</label>
+          <input class="input" id="s-pass" name="pass" type="password" placeholder="••••••••" required>
+
+          <div class="spacer"></div>
+          <button class="btn full" type="submit">Нэвтрэх</button>
+          <div class="register">
+            <a id="register" href="register.html">Бүртгүүлэх</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+
+

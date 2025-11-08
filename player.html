@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тоглогчийн харагдац - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд Тоглогч</span>
+    </div>
+    <nav style="display:flex; gap:10px; align-items:center;">
+      <a class="btn secondary" href="student-dashboard.html">Самбар</a>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-top:24px;">
+    <section class="card panel player-stage" id="player-stage">
+      <div id="player-status" class="player-status waiting">
+        <h2>Хост хүлээж байна…</h2>
+        <p class="muted">Бэлэн байгаарай! Хост асуулт эхлүүлэхэд автоматаар харагдана.</p>
+      </div>
+      <div id="player-question" class="player-question" style="display:none;"></div>
+      <div id="player-feedback" class="player-feedback" style="display:none;"></div>
+    </section>
+
+    <section class="card panel" id="player-scorecard">
+      <h3 style="margin-top:0;">Таны ахиц</h3>
+      <p class="muted">Хост асуулт бүрийг хаах үед оноо шинэчлэгдэнэ.</p>
+      <div id="player-score" class="player-score">Оноо: 0</div>
+      <div id="player-history" class="player-history"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/game.js"></script>
+</body>
+</html>
+
+

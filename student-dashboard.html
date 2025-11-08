@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сурагчийн самбар - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд</span>
+    </div>
+    <nav style="display:flex; gap:10px;">
+      <a class="btn secondary" href="index.html">Гарах</a>
+    </nav>
+  </header>
+
+  <div class="dashboard">
+    <aside class="sidebar card">
+      <div class="side-title">Навигаци</div>
+      <nav class="side-nav">
+        <a class="side-link active" href="student-dashboard.html">Тавтай морил</a>
+        <a class="side-link" href="topics.html">Тоглоомын сэдвүүд</a>
+        <a class="side-link" href="articles.html">Нийтлэлүүд</a>
+        <a class="side-link" href="join-room.html">Өрөөнд нэгдэх</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <section class="card panel">
+        <h2 style="margin-top:0;">Сурагч аа, тавтай морил</h2>
+        <p class="muted">Менюг ашиглан сэдвүүд судлах, нийтлэл унших, эсвэл өрөөнд нэгдэх.</p>
+        <div class="spacer"></div>
+        <div class="grid-2">
+          <a class="btn" href="join-room.html">Өрөөнд нэгдэх</a>
+          <a class="btn secondary" href="articles.html">Нийтлэл унших</a>
+        </div>
+      </section>
+
+        <section class="card panel recent-games-card">
+          <header class="recent-games-head">
+            <div>
+              <h3>Сүүлийн тоглолтууд</h3>
+              <p class="muted" style="margin:6px 0 0;">Дундаж нарийвчлалтай, шилдэг гүйцэтгэлтэй хамгийн сүүлийн сешнүүдийн агшин зураг.</p>
+            </div>
+            <button class="btn secondary" id="refresh-games" type="button">Шинэчлэх</button>
+          </header>
+          <div id="recent-games" class="recent-games-list">
+            <div class="card panel" style="background: rgba(255,255,255,.02); border-style: dashed;">
+              <strong>Loading analytics…</strong>
+              <p class="muted" style="margin-top:8px;">The latest game breakdown will appear here in a moment.</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

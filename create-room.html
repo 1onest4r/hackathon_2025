@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Өрөө үүсгэх - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд</span>
+    </div>
+    <nav style="display:flex; gap:10px;">
+      <a class="btn secondary" href="teacher-dashboard.html">Самбар руу буцах</a>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-top:24px;">
+    <section class="card panel" style="max-width:720px; margin:0 auto;">
+      <h2 style="margin-top:0;">Өрөө үүсгэх</h2>
+      <p class="muted">Горимыг сонгоно уу: Сонгодог (хурдан хариу илүү оноо) эсвэл Жеопарди (20–100 оноо).</p>
+      <form id="create-room-form">
+        <label class="label" for="room-name">Өрөөний нэр</label>
+        <input class="input" id="room-name" name="room" type="text" placeholder="жишээ: Алгебр дасгал" required>
+
+        <label class="label" for="room-topic">Сэдэв</label>
+        <select class="input" id="room-topic" name="topic" required>
+          <option value="" disabled selected>Сэдвийг сонгоно уу</option>
+          <option value="Mathematics">10-р Анги</option>
+          <option value="Science">11-р Ангин</option>
+          <option value="Science">12-р Анги</option>
+
+        </select>
+
+        <label class="label" for="room-capacity">Тоглогчийн хэмжээ</label>
+        <input class="input" id="room-capacity" name="capacity" type="number" min="1" max="200" value="20" required>
+
+        <label class="label" for="mode">Тоглоомын горим</label>
+        <select class="input" id="mode" name="mode" required>
+          <option value="classic">Сонгодог (4 сонголт, хурдны үндсэн оноо)</option>
+          <option value="jeopardy">Жеопарди (20–100 Оноо)</option>
+        </select>
+
+        <div id="classic-settings" class="card panel" style="margin-top:12px;">
+          <strong>Сонгодог тохиргоо</strong>
+          <label class="label" for="question-time">Асуулт бүрийн хугацаа (секунд)</label>
+          <input class="input" id="question-time" type="number" min="5" max="120" value="30">
+
+          <label class="label" for="base-points">Зөв хариултын үндсэн оноо</label>
+          <input class="input" id="base-points" type="number" min="100" max="2000" value="1000">
+
+          <label class="label" for="max-questions">Асуултын тоо</label>
+          <input class="input" id="max-questions" type="number" min="1" max="50" value="10">
+          <p class="muted">Хурдан хариулсан нь илүү оноо авна.</p>
+        </div>
+
+        <div id="jeopardy-settings" class="card panel" style="margin-top:12px; display:none;">
+          <strong>Жеопарди тохиргоо</strong>
+          <p class="muted">Асуултууд 20, 40, 60, 80, эсвэл 100 оноотой.</p>
+          <label class="label" for="jeopardy-grid">Самбарын багана (ангилал)</label>
+          <input class="input" id="jeopardy-grid" type="number" min="3" max="8" value="5">
+
+          <label class="label" for="max-questions-jeopardy">Асуултын тоо</label>
+          <input class="input" id="max-questions-jeopardy" type="number" min="1" max="50" value="15">
+        </div>
+
+        <div class="spacer"></div>
+        <button class="btn" type="submit">Өрөө үүсгэх</button>
+        <a class="btn secondary" href="teacher-dashboard.html">Цуцлах</a>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+

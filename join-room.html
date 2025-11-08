@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Өрөөнд нэгдэх - СурМэд</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="header card">
+    <div class="brand">
+      <span class="brand-badge"><img src="assets/CM.svg" alt="Brainstorm Logo"></span>
+      <span>СурМэд</span>
+    </div>
+    <nav style="display:flex; gap:10px;">
+      <a class="btn secondary" href="student-dashboard.html">Самбар руу буцах</a>
+    </nav>
+  </header>
+
+  <main class="container" style="padding-top:24px;">
+    <section class="card panel" style="max-width:720px; margin:0 auto;">
+      <h2 style="margin-top:0;">Өрөөнд нэгдэх</h2>
+      <div id="scoring-info" class="muted">Онооны дүрмийг ачааллаж байна…</div>
+      <div id="join-status" class="muted" style="margin:8px 0 14px;"></div>
+      <form id="join-room-form">
+        <label class="label" for="room-code">Өрөөний код</label>
+        <input class="input" id="room-code" name="code" type="text" placeholder="жишээ: 8452" required>
+
+        <label class="label" for="nickname">Хоч нэр</label>
+        <input class="input" id="nickname" name="nick" type="text" placeholder="Таны харагдах нэр" required>
+
+        <div class="spacer"></div>
+        <button class="btn" type="submit">Нэгдэх</button>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand"><span></span><span>СурМэд</span></div>
+        <p class="footer-meta">© 2025 СурМэд. Бүх эрх хуулиар хамгаалагдсан.</p>
+      </div>
+      <div class="footer-contacts">
+        <strong>Contact</strong>
+        <span>Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></span>
+        <span>Email: <a href="mailto:hello@brainstorm.gg">hello@brainstorm.gg</a></span>
+      </div>
+      <div class="footer-social" aria-label="Brainstorm social platforms">
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
+
+
